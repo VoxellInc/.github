@@ -73,3 +73,10 @@ npx -y @voxell/forge-mcp
 
 - [`VoxellInc/lux_os`](https://github.com/VoxellInc/lux_os): Local-first real-time edge state broker without database bottlenecks.
 - [`VoxellInc/lux_sdk`](https://github.com/VoxellInc/lux_sdk): Ultra-lightweight WebSocket state sync client (`@voxell/lux`).
+
+### Direct VCIY Intelligence Surfaces & Compliance Trackers
+
+- **[Live CISA KEV Catalog & Due Dates](https://vciy.com/kev)** ([Atom feed](https://vciy.com/feeds/kev.xml))
+- **[CISA BOD 26-04 Compliance & Remediation Tracker](https://vciy.com/compliance/bod-26-04)**
+- **[Vulnerability Decision Records (VDR)](https://vciy.com/vdr)** and **[CycloneDX / OpenVEX Audit Gate](https://vciy.com/vex)**
+- **[Original Security Advisories](https://vciy.com/advisories)** ([Atom feed](https://vciy.com/feeds/advisories.xml)) and **[Multi-Authority Field Notes](https://vciy.com/articles)**
