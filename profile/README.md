@@ -1,8 +1,14 @@
 # Voxell, Inc.
 
+[![Voxell AI Docs Truth](https://api.voxell.ai/badge/voxell.ai.svg)](https://voxell.ai/audit/)
+[![vciy Docs Truth](https://api.voxell.ai/badge/vciy.com.svg)](https://voxell.ai/audit/)
+[![vciy VEX Audit](https://app.vciy.com/api/v1/badge/vex?status=pass)](https://vciy.com/vex)
+[![vciy CISA KEV](https://app.vciy.com/api/v1/badge/kev)](https://vciy.com/kev)
+
 GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure, and multi-authority vulnerability intelligence. NVIDIA Inception member, based in California.
 
-- **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [https://voxell.ai/forge/](https://voxell.ai/forge/) | [https://voxell.ai/atlas/](https://voxell.ai/atlas/)
+- **Open Engineering, Benchmarks & MCP Hub (`github.io`):** [https://voxellinc.github.io](https://voxellinc.github.io) | [CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/) | [MCP & CI Guide](https://voxellinc.github.io/mcp/)
+- **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [https://voxell.ai/forge/](https://voxell.ai/forge/) | [https://voxell.ai/atlas/](https://voxell.ai/atlas/) | [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 - **Autonomous Agent Storefronts (`ZeroClick`):** [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) | [https://agents.vciy.com/manifest.json](https://agents.vciy.com/manifest.json)
 - **Zero-Install Remote Streamable HTTP MCP:** `https://api.voxell.ai/mcp/try` (`ai.voxell/forge`) | `https://app.vciy.com/api/v1/mcp` (`ai.voxell/vciy`)
 - **AI Docs Truth Leaderboard & Vector Error Reference:** [https://voxell.ai/audit/](https://voxell.ai/audit/) | [https://voxell.ai/errors/](https://voxell.ai/errors/)
