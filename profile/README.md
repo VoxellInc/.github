@@ -7,7 +7,7 @@
 
 GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure, and multi-authority vulnerability intelligence. NVIDIA Inception member, based in California.
 
-- **Open Engineering, Benchmarks & MCP Hub (`github.io`):** [https://voxellinc.github.io](https://voxellinc.github.io) | [CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/) | [MCP & CI Guide](https://voxellinc.github.io/mcp/)
+- **Open Engineering, Benchmarks & MCP Hub (`github.io`):** [https://voxellinc.github.io](https://voxellinc.github.io) | [Security & OpenVEX Proof](https://voxellinc.github.io/security/) | [CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/) | [MCP & CI Guide](https://voxellinc.github.io/mcp/) | [Founder Profile](https://jcorners68.github.io/)
 - **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [https://voxell.ai/forge/](https://voxell.ai/forge/) | [https://voxell.ai/atlas/](https://voxell.ai/atlas/) | [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 - **Autonomous Agent Storefronts (`ZeroClick`):** [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) | [https://agents.vciy.com/manifest.json](https://agents.vciy.com/manifest.json)
 - **Zero-Install Remote Streamable HTTP MCP:** `https://api.voxell.ai/mcp/try` (`ai.voxell/forge`) | `https://app.vciy.com/api/v1/mcp` (`ai.voxell/vciy`)
