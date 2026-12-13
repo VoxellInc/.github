@@ -2,8 +2,8 @@
 
 [![Voxell AI Docs Truth](https://api.voxell.ai/badge/voxell.ai.svg)](https://voxell.ai/audit/)
 [![vciy Docs Truth](https://api.voxell.ai/badge/vciy.com.svg)](https://voxell.ai/audit/)
-[![vciy VEX Audit](https://app.vciy.com/api/v1/badge/vex?status=pass)](https://vciy.com/vex)
-[![vciy CISA KEV](https://app.vciy.com/api/v1/badge/kev)](https://vciy.com/kev)
+[![OpenVEX Verified](https://app.vciy.com/badge/openvex.svg)](https://vciy.com/verify)
+[![Live CISA KEV](https://app.vciy.com/badge/kev.svg)](https://vciy.com/kev)
 
 GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure, and multi-authority vulnerability intelligence. NVIDIA Inception member, based in California.
 
@@ -11,6 +11,7 @@ GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure
 - **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [https://voxell.ai/forge/](https://voxell.ai/forge/) | [https://voxell.ai/atlas/](https://voxell.ai/atlas/) | [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
 - **Autonomous Agent Storefronts (`ZeroClick`):** [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) | [https://agents.vciy.com/manifest.json](https://agents.vciy.com/manifest.json)
 - **Zero-Install Remote Streamable HTTP MCP:** `https://api.voxell.ai/mcp/try` (`ai.voxell/forge`) | `https://app.vciy.com/api/v1/mcp` (`ai.voxell/vciy`)
+- **Frontier LLM Leaderboards & Receipt Verifier:** [Voxell Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/) | [VCIY CVE, KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) | [Client-Side OpenVEX & SHA-256 Verifier](https://vciy.com/verify)
 - **AI Docs Truth Leaderboard & Vector Error Reference:** [https://voxell.ai/audit/](https://voxell.ai/audit/) | [https://voxell.ai/errors/](https://voxell.ai/errors/)
 - **vciy & Vesper Sovereign AI:** [https://vciy.com](https://vciy.com) | [https://vciy.com/vesper](https://vciy.com/vesper) | [https://vciy.com/vdr](https://vciy.com/vdr) | [https://vciy.com/kev](https://vciy.com/kev)
 
