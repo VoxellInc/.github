@@ -8,9 +8,9 @@
 GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure, and multi-authority vulnerability intelligence. NVIDIA Inception member, based in California.
 
 - **Open Engineering, Benchmarks & MCP Hub (`github.io`):** [https://voxellinc.github.io](https://voxellinc.github.io) | [Security & OpenVEX Proof](https://voxellinc.github.io/security/) | [CC-BY-4.0 Benchmarks](https://voxellinc.github.io/benchmarks/) | [MCP & CI Guide](https://voxellinc.github.io/mcp/) | [Founder Profile](https://jcorners68.github.io/)
-- **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [https://voxell.ai/forge/](https://voxell.ai/forge/) | [https://voxell.ai/atlas/](https://voxell.ai/atlas/) | [arXiv Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
+- **Voxell Forge & Platform:** [https://voxell.ai](https://voxell.ai) | [Live MCP Inspector & Hub](https://voxell.ai/mcp/#mcp-live-demo) | [Certified Retrieval Receipts](https://voxell.ai/retrieval/) | [SEC EDGAR Receipts](https://voxell.ai/retrieval/sec-filings/) | [USPTO Patent Receipts](https://voxell.ai/retrieval/uspto-patents/) | [NASA NTRS Receipts](https://voxell.ai/retrieval/nasa-reports/) | [arXiv Receipts](https://voxell.ai/retrieval/arxiv-papers/)
 - **Autonomous Agent Storefronts (`ZeroClick`):** [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) | [https://agents.vciy.com/manifest.json](https://agents.vciy.com/manifest.json)
-- **Zero-Install Remote Streamable HTTP MCP:** `https://api.voxell.ai/mcp/try` (`ai.voxell/forge`) | `https://app.vciy.com/api/v1/mcp` (`ai.voxell/vciy`)
+- **Zero-Install Remote Streamable HTTP MCP:** `https://api.voxell.ai/mcp` (`ai.voxell/forge@0.3.0`) | `https://voxell.ai/s/sec_edgar_filings/mcp` | `https://voxell.ai/s/uspto_patents/mcp` | `https://voxell.ai/s/nasa_technical_reports/mcp` | `https://app.vciy.com/api/v1/mcp` (`ai.voxell/vciy`)
 - **Frontier LLM Leaderboards & Receipt Verifier:** [Voxell Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/) | [VCIY CVE, KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) | [Client-Side OpenVEX & SHA-256 Verifier](https://vciy.com/verify)
 - **AI Docs Truth Leaderboard & Vector Error Reference:** [https://voxell.ai/audit/](https://voxell.ai/audit/) | [https://voxell.ai/errors/](https://voxell.ai/errors/)
 - **vciy & Vesper Sovereign AI:** [https://vciy.com](https://vciy.com) | [https://vciy.com/vesper](https://vciy.com/vesper) | [https://vciy.com/vdr](https://vciy.com/vdr) | [https://vciy.com/kev](https://vciy.com/kev)
@@ -21,22 +21,23 @@ GPU-native AI retrieval, verified document answers, sovereign VPC infrastructure
 
 [**Voxell Forge**](https://voxell.ai/forge/) unifies OpenAI-compatible vector embeddings, structure-aware document ingestion, `C_corpus` zero-LLM dialect conditioning, **Coherence** pre-query contradiction detection (`GET /v1/answers/{corpus}/conflicts`), **Max** two-stage neural reranking, hosted [Atlas Spaces](https://voxell.ai/atlas/) (`/s/{slug}/mcp`), and Streamable HTTP MCP under a single predictable bill (`$0` reader and coding-agent seats; hard HTTP `402` caps with zero surprise overages).
 
-- **Measured Retrieval Precision:** `0.8849 nDCG@10` and `75.93% Strict@1` with `Max` neural reranking; `99.04% Recall@20` on `Pro` (`2560d`) with `C_corpus` conditioning ([retrieval receipts](https://voxell.ai/retrieval/)).
+- **Measured Public-Corpus Receipts (`2026-12-19`):** `87%` first-result answer accuracy and `95%` top-three answer accuracy across `7,817` public documents and `980,885` passages (`SEC EDGAR`, `USPTO`, `NASA NTRS`, `arXiv` - model-written and model-judged; full receipts including misses at [https://voxell.ai/retrieval/](https://voxell.ai/retrieval/)).
 - **Research Model Provenance:** Voxell's `Ingot-8B-R3` scored `75.98` Mean (Task) across the 41 MTEB English v2 tasks; when MTEB published its results in June 2026, that was, to our knowledge, the #1 score among English embedding models developed in the US ([model card](https://huggingface.co/JCorners/Ingot-8B-R3), [engineering notes](https://voxell.ai/engineering/ingot_poured/)).
-- **Embedding Tiers:** `Turbo` (`1024d`, `$0` free forever, rate-limited, never metered) and `Pro` (`2560d` server-side L2 Matryoshka `256..2560`, `$0.25` per 1M tokens).
-- **Autonomous Agent Storefront (`ZeroClick`):** Agents self-provision Free (`$0`) or Builder (`$49/mo`) plans via [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) and [https://agents.voxell.ai/manifest.json](https://agents.voxell.ai/manifest.json) (`ZC-Agent-Authorization: Bearer <fk_key>` on `402` payment challenges).
+- **Embedding & Retrieval Tiers:** `Turbo` (`1024d`, `$0` sandbox), `Preon` (`384d`, `$0.04` per 1M tokens with Smart Dictionary conditioning), `Pro` (`2560d`, `$0.12` per 1M tokens), and `Ultra` (`4096d`, `$0.40` per 1M tokens).
+- **Autonomous Agent Storefront (`ZeroClick`):** Agents self-provision Free (`$0`) or Builder (`$24/mo` monthly / `$19/mo` annual) plans via [https://agents.voxell.ai/llms.txt](https://agents.voxell.ai/llms.txt) and [https://agents.voxell.ai/manifest.json](https://agents.voxell.ai/manifest.json) (`ZC-Agent-Authorization: Bearer <fk_key>` on `402` payment challenges).
 - **Forge Local Sovereign VPC:** Runs inside your AWS VPC on a single 24 GB GPU (`< 14 GB` VRAM footprint on `g6.xlarge` L4 or `g5.xlarge` A10G) with zero data egress and unmetered queries ([pricing & VPC specs](https://voxell.ai/pricing/)).
 
 ### 1-Click & CLI MCP Quickstart (Zero Signup)
 
 ```bash
-# OpenAI Codex CLI (Forge verified docs, contradiction X-Ray & bake-offs)
-codex mcp add voxell-forge --url https://api.voxell.ai/mcp/try
+# Primary-source Authority MCPs (zero API key required)
+claude mcp add --transport http sec-edgar https://voxell.ai/s/sec_edgar_filings/mcp
+claude mcp add --transport http uspto https://voxell.ai/s/uspto_patents/mcp
+claude mcp add --transport http nasa https://voxell.ai/s/nasa_technical_reports/mcp
+claude mcp add --transport http forge https://api.voxell.ai/mcp
+codex mcp add forge --url https://api.voxell.ai/mcp
 
-# Claude Code (Streamable HTTP)
-claude mcp add --transport http voxell-forge https://api.voxell.ai/mcp/try
-
-# Local stdio fallback (@voxell/forge-mcp v0.2.1)
+# Local stdio fallback (@voxell/forge-mcp v0.3.0, Sealmark Grade A)
 npx -y @voxell/forge-mcp
 ```
 
